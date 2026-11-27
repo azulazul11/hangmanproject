@@ -1,19 +1,14 @@
-BLUE-HANGMAN
+BLUEMAN is an interactive program that aims to test and strengthen users’ English vocabulary through a word-guessing game. The program allows users to play individually or in pairs, offering different game modes to make the experience more dynamic and competitive.
+In single-player mode, the user must guess a word selected at random based on the chosen difficulty level (easy, medium, or hard), with a maximum of seven attempts. In two-player mode, one participant chooses a word that the other must guess. Players can set up multiple rounds, keep track of results, and determine who has the most wins at the end of the competition.
+The program features a main menu that allows users to view statistics, review game history, and add new words to the files corresponding to each difficulty level. In this way, BLUEMAN aims to combine English language learning with entertainment, competition.
 
-This project is about guessing a mystery word. The player will have six opportunities to guess the word. If the player reaches the sixth attempt without guessing the correct word, they lose the game. However, if they guess the word before using all six attempts, they win.
 
-I think this project is interesting because it allows us to use different types of functions and programming concepts in Python, such as the random function, conditionals, Boolean operators, lists, and string manipulation.
+Instructions to run it from the terminal
+Make sure the file is in Downloads or Desktop
+Open “símbolo del sistema”
+Write “cd Desktop” python blueman.py” in simbolo de sistema
+You are ready to play
 
-The game starts by using the random function to select a mystery word from a file. Then, we will use lists and strings to allow the player to enter their guesses. We will also use conditionals such as if to validate the player's answers, else to continue the game when the answer is incorrect, and elif to handle other possible situations and determine when the game should end.
-
-These conditionals will help us validate the player's answers and control the flow of the game until the player either wins or loses. For every mistake the player makes, the program will display another part of the little blue man. At the same time, it will show the missing letters of the mystery word and the letters that the player has already guessed.
-
-1. Start at the very first item in the list.
-
-2. Compare the current item with the target value you are looking for.
-
-3. If it matches, report its position and stop.
-
-4. If it doesn't match, move to the next item and repeat step 2.
-
-5. If you reach the end of the list without finding it, report that the item is not present.
+Instructions to install de external library
+Open “símbolo del sistema”
+Write “py -m pip install colorama”
